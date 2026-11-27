@@ -1,6 +1,6 @@
 # VAPT Report Templates
 
-Reusable, professional Markdown templates for **Vulnerability Assessment and Penetration Testing** engagements. They work for **web, network, API, and cloud** assessments and follow the structure used across my portfolio projects.
+These are the templates I built up while writing my own lab reports. I kept reaching for the same structure (scope first, then findings, then a remediation plan and a retest), so I cleaned them up into a reusable set. They're written to work for **web, network, API and cloud** assessments, and they're the same structure my other portfolio reports use.
 
 ![Format](https://img.shields.io/badge/Format-Markdown%20%2B%20CSV-blue) ![Use](https://img.shields.io/badge/Use-Web%20%7C%20Network%20%7C%20API%20%7C%20Cloud-orange) ![License](https://img.shields.io/badge/License-MIT-lightgrey)
 
